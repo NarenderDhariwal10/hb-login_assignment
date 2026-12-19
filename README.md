@@ -1,6 +1,10 @@
 # HB+ Workspace
 
 Cross-platform workspace sign-in and dashboard built with Expo, React Native, React Native Web, and Firebase Authentication. The JavaScript monorepo keeps the frontend and backend separate:
+Live Link: https://hbworkspace.netlify.app/
+## Screenshots
+
+![HB+ workplace](screenshots/image.png)
 
 ```text
 frontend/
