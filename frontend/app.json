@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "HB+ Workspace",
+    "slug": "hbplus-workspace",
+    "scheme": "hbplus",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "plugins": [
+      "expo-router",
+      "expo-web-browser"
+    ],
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "fit.hbplus.workspace"
+    },
+    "android": {
+      "package": "fit.hbplus.workspace"
+    }
+  }
+}
